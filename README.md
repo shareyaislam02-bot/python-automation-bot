@@ -1,3 +1,5 @@
+![banner](python-automation-bot-banner.png)
+
 <div align="center">
 
 # 🤖 Python Automation Bot
